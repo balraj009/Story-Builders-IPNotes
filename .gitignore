@@ -1,0 +1,78 @@
+/node_module# ============================================
+# IPNotes – .gitignore
+# Next.js 16 • TypeScript • Tailwind • Web3
+# ============================================
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Environment Files (VERY IMPORTANT) ---
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.*.local
+
+# Do NOT commit Story Protocol or RPC keys
+STORY_PROTOCOL_API_KEY=
+STORY_PROTOCOL_PRIVATE_KEY=
+NFT_STORAGE_KEY=
+MONGODB_URI=
+SUPABASE_URL=
+SUPABASE_ANON_KEY=
+
+# --- Next.js Build Output ---
+.next/
+out/
+dist/
+coverage/
+
+# --- Logs ---
+logs/
+*.log
+*.log.*
+debug.log
+
+# --- OS / Editor Files ---
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Temporary Uploads (from file-uploader) ---
+/uploads
+/public/uploads
+/tmp
+*.tmp
+
+# --- Static assets cache ---
+public/.cache
+
+# --- Build Artifacts ---
+*.local
+*.lock
+*.bak
+
+# --- Lint/Format Tools ---
+.eslintcache
+.prettiercache
+
+# --- Story Protocol metadata cache ---
+.story-cache/
+.story/
+ipfs-temp/
+ipfs-cache/
+
+# --- Ignore test artifacts ---
+/test-results
+/playwright-report
